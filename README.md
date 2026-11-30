@@ -2,9 +2,9 @@
 
 # 👋 Hello, I'm Shushay Kebedew
 
-### Full-Stack Developer • React • Next.js • TypeScript • Node.js
+### Software Developer • React • Next.js • Node.js
 
-I build reliable, user-friendly web applications with modern technologies, focusing on maintainable code, practical architecture, and intuitive interfaces.
+I build fast, scalable, and user-friendly web applications with modern technologies. I enjoy creating clean, maintainable code, intuitive user interfaces, and automation solutions that solve real-world problems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shushay-kebedew/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://shushaykebedew-portfolio.vercel.app/)
@@ -16,9 +16,9 @@ I build reliable, user-friendly web applications with modern technologies, focus
 
 ## 🚀 About Me
 
-I'm a full-stack developer focused on building modern web applications with **React, Next.js, TypeScript, Node.js, and PostgreSQL**. I work across frontend interfaces, REST APIs, database-backed features, and deployment workflows.
+I'm a software developer passionate about building modern web applications with **React, Next.js, TypeScript, Node.js, and PostgreSQL**. I focus on writing clean, maintainable code, creating accessible and responsive interfaces, and delivering great user experiences.
 
-I enjoy turning product requirements into reliable software and continuously improving my knowledge of backend architecture, system design, and maintainable application patterns.
+I enjoy turning ideas into reliable products that solve real-world problems while continuously improving my knowledge of backend architecture, system design, and scalable application patterns.
 
 ---
 
@@ -32,7 +32,7 @@ I enjoy turning product requirements into reliable software and continuously imp
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Frontend
+### Web & UI
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -86,6 +86,9 @@ I enjoy turning product requirements into reliable software and continuously imp
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
 
 ### Networking & Security
@@ -109,17 +112,11 @@ I enjoy turning product requirements into reliable software and continuously imp
 
 ### Exploring
 
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![System Design](https://img.shields.io/badge/System_Design-4B5563?style=for-the-badge&logo=blueprint&logoColor=white)
----
-
-## 📊 GitHub Analytics
-
-<div>
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=shushaykebedew&layout=compact&theme=radical&hide_border=true)
-
-</div>
+![AI Engineer](https://img.shields.io/badge/AI_Engineer-6366F1?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
 
@@ -129,6 +126,7 @@ I enjoy turning product requirements into reliable software and continuously imp
 - Creating clean and maintainable code
 - Designing responsive and accessible interfaces
 - Learning modern technologies and best practices
+- Exploring AI automation and workflow development
 
 ---
 
