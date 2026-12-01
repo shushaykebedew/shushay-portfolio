@@ -14,6 +14,7 @@ import {
   Check,
   Sparkles,
 } from "lucide-react";
+import { FaXTwitter } from "react-icons/fa6";
 import { motion, AnimatePresence } from "framer-motion";
 import { useCopyToClipboard } from "../../hooks/useCopyToClipboard";
 
@@ -31,10 +32,10 @@ const socialLinks = [
     label: "LinkedIn",
   },
   {
-    icon: Twitter,
-    link: "https://x.com/Shushay_Kebedew",
-    label: "X (Twitter)",
-  },
+  icon: FaXTwitter,
+  link: "https://x.com/Shushay_Kebedew",
+  label: "X",
+},
   {
     icon: Instagram,
     link: "https://www.instagram.com/shushay_kebedew",
