@@ -8,7 +8,6 @@ import xCafe from "../../assets/x-cafe.jpg";
 import AI_Powered_Fraud_Detection from "../../assets/AI_Powered_Fraud_Detection.jpg";
 import era_img from "../../assets/era-img.jpg";
 import blih_ops_img from "../../assets/blih-ops-img.jpg";
-import ethionomistBanner from "../../assets/ethionomist-banner.jpg";
 
 export const PROJECT_CATEGORIES = [
   { id: "all", label: "All" },
@@ -159,7 +158,7 @@ export const projects = [
     category: "fullstack",
     description:
       "Economic intelligence platform focused on Ethiopia, bringing together economic news, research, structured data, and investment information. Built as a full-stack platform with a public website, administration dashboard, and API to support editorial publishing, economic data management, and investor-focused content.",
-    image: ethionomistBanner,
+    image: blih_ops_img,
     tech: [
       "Next.js",
       "React",
