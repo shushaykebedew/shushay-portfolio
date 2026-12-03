@@ -19,7 +19,7 @@ export const PROJECT_CATEGORIES = [
 
 export const projects = [
   {
-    title: "Blih-Ops Talent & Skills",
+    title: "BlihOps Talent & Skills",
     category: "fullstack",
     description:
       "A unified talent and skills platform that brings learning, verified talent discovery, employer subscriptions, and recruitment operations into one system. Built as a full-stack monorepo with a Next.js web application, Express REST API, shared TypeScript packages, and a PostgreSQL data layer.",
@@ -194,7 +194,7 @@ export const projects = [
   },
   {
     title: "X Cafe",
-    category: "fullstack",
+    category: "frontend",
     description:
       "Built an admin dashboard for a QR-based café ordering system with real-time order updates, menu management, and order tracking. Enabled customers to place orders via QR scan while staff manage and monitor incoming orders efficiently. Focused on real-time sync and streamlined café operations.",
     image: xCafe,
