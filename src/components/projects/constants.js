@@ -8,6 +8,7 @@ import xCafe from "../../assets/x-cafe.jpg";
 import AI_Powered_Fraud_Detection from "../../assets/AI_Powered_Fraud_Detection.jpg";
 import era_img from "../../assets/era-img.jpg";
 import blih_ops_img from "../../assets/blih-ops-img.jpg";
+import ethionomistBanner from "../../assets/ethionomist-banner.jpg";
 
 export const PROJECT_CATEGORIES = [
   { id: "all", label: "All" },
@@ -154,6 +155,29 @@ export const projects = [
     githubUrl: "https://github.com/shushaykebedew/ai-powered-fraud-detection",
   },
   {
+    title: "Ethionomist",
+    category: "fullstack",
+    description:
+      "Economic intelligence platform focused on Ethiopia, bringing together economic news, research, structured data, and investment information. Built as a full-stack platform with a public website, administration dashboard, and API to support editorial publishing, economic data management, and investor-focused content.",
+    image: ethionomistBanner,
+    tech: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Nx / pnpm Monorepo",
+      "Chapa",
+      "Stripe",
+      "Resend",
+      "Cloudinary",
+    ],
+    demoUrl: "https://ethionomist.blihmarketing.com/",
+  },
+  {
     title: "Blih-Ops Talent & Skills",
     category: "fullstack",
     description:
@@ -187,7 +211,7 @@ export const projects = [
       "Vitest / Jest",
       "Playwright",
     ],
-    demoUrl: "https://blihops-talent-and-skills.vercel.app/",
+    demoUrl: "https://hub.blihops.com/",
   },
   {
     title: "Ethio Real Estate Awards",
