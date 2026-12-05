@@ -13,7 +13,7 @@ const totalCertifications = certifications.reduce(
 const STATS = [
   { label: "Years Experience", value: 2, suffix: "+", icon: Briefcase },
   { label: "Projects Delivered", value: 20, suffix: "+", icon: Code },
-  { label: "Courses & Credentials", value: totalCertifications, suffix: "+", icon: Award },
+  { label: "Courses & Credentials", value: totalCertifications, suffix: "", icon: Award },
 ];
 
 export default function About() {
@@ -114,7 +114,7 @@ export default function About() {
                 <div className="w-full h-full rounded-full overflow-hidden shadow-2xl bg-slate-100 dark:bg-slate-900 ring-4 ring-cyan-500/30">
                   <img
                     src={AboutImg}
-                    alt="Shushay Kebedew – Full-Stack Developer"
+                    alt="Shushay Kebedew – Software Engineer"
                     className="w-full h-full object-cover grayscale-[10%] hover:grayscale-0 transition duration-500 group-hover:scale-105"
                     style={{ transform: "scale(1.15) translateY(-6%)" }}
                     loading="lazy"
@@ -170,15 +170,14 @@ export default function About() {
                 , a Software Engineer with 2+ years of experience building and improving
                 web applications for local teams and international clients. I started
                 in frontend development at Metnee Systems and progressed into full-stack
-                work at Blih Marketing & Communications. My work spans responsive
+                work at Blih Marketing & Communications PLC. My work spans responsive
                 interfaces, REST APIs, and database-backed application features.
               </p>
 
               <p className="leading-relaxed text-xs sm:text-sm md:text-base 2xl:text-lg text-slate-600 dark:text-slate-400 font-medium">
-                I approach development by understanding the problem, choosing a practical
-                implementation, and carrying it through testing and delivery. I focus
-                on maintainable code, reusable components, dependable API integrations,
-                and clear collaboration throughout the development process.
+                I focus on practical engineering: translating requirements into maintainable code,
+                building reusable interfaces and dependable API integrations, and validating
+                features through testing before delivery.
               </p>
             </div>
 

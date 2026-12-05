@@ -127,7 +127,7 @@ export default function Hero() {
           {/* Description */}
           <p className="text-slate-700 dark:text-slate-300 mb-6 sm:mb-8 2xl:mb-10 max-w-xl 2xl:max-w-2xl text-sm sm:text-base lg:text-lg 2xl:text-xl font-medium leading-relaxed">
             <strong className="text-slate-900 dark:text-white font-extrabold">Software Engineer</strong>{" "}
-            building production-ready web applications from responsive interfaces to backend services. I work with React, Next.js, TypeScript, Node.js, PostgreSQL, and Prisma, and bring additional experience applying machine learning to data-driven problems.
+            building production-ready web applications, from responsive interfaces to backend services. I specialize in React, Next.js, TypeScript, Node.js, PostgreSQL, and Prisma, with additional experience applying machine learning to data-driven problems.
           </p>
 
           {/* Tech stack badges */}

@@ -1,12 +1,12 @@
 export const experience = [
   {
     role: "Full-Stack Developer",
-    company: "Blih Marketing and Communications PLC",
+    company: "Blih Marketing & Communications PLC",
     year: "Jun 2026 - Present",
     details: [
-      "Translate product requirements and project documentation into implementation tasks, contributing across UI/UX, full-stack development, testing, and deployment workflows.",
+      "Translate product requirements into implementation tasks and contribute across UI/UX, full-stack development, testing, and deployment.",
       "Build and maintain responsive React and Next.js interfaces, reusable components, Node.js REST APIs, and PostgreSQL-backed application features.",
-      "Collaborate on implementation, validate user flows and API behavior, troubleshoot defects, and support deployment and DevOps tasks.",
+      "Validate user flows and API behavior, troubleshoot defects, and support deployment and DevOps workflows.",
     ],
   },
   {
