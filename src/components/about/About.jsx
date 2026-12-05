@@ -31,9 +31,10 @@ export default function About() {
       // Image & Left Column entrance
       gsap.fromTo(
         imageWrapperRef.current,
-        { opacity: 0, scale: 0.9, y: 30 },
+        { opacity: 0, filter: "blur(10px)", scale: 0.9, y: 30 },
         {
           opacity: 1,
+          filter: "blur(0px)",
           scale: 1,
           y: 0,
           duration: 0.8,
@@ -48,11 +49,12 @@ export default function About() {
       // Right Column Content Stagger
       gsap.fromTo(
         contentColRef.current.children,
-        { opacity: 0, y: 30 },
+        { opacity: 0, filter: "blur(10px)", y: 30 },
         {
           opacity: 1,
+          filter: "blur(0px)",
           y: 0,
-          duration: 0.65,
+          duration: 0.7,
           stagger: 0.12,
           ease: "power2.out",
           scrollTrigger: {

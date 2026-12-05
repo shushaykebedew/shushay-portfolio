@@ -23,12 +23,13 @@ export default function Education() {
         if (!card) return;
         gsap.fromTo(
           card,
-          { opacity: 0, y: 35, scale: 0.96 },
+          { opacity: 0, filter: "blur(10px)", y: 35, scale: 0.96 },
           {
             opacity: 1,
+            filter: "blur(0px)",
             y: 0,
             scale: 1,
-            duration: 0.65,
+            duration: 0.7,
             delay: idx * 0.15,
             ease: "power3.out",
             scrollTrigger: {
