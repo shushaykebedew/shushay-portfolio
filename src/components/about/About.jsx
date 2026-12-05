@@ -13,7 +13,7 @@ const totalCertifications = certifications.reduce(
 const STATS = [
   { label: "Years Experience", value: 2, suffix: "+", icon: Briefcase },
   { label: "Projects Delivered", value: 20, suffix: "+", icon: Code },
-  { label: "Courses & Credentials", value: totalCertifications, suffix: "", icon: Award },
+  { label: "Courses & Credentials", value: totalCertifications, suffix: "+", icon: Award },
 ];
 
 export default function About() {
