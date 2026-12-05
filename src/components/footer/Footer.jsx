@@ -14,13 +14,18 @@ import {
   Check,
   Sparkles,
 } from "lucide-react";
-import { FaXTwitter } from "react-icons/fa6";
+import { FaXTwitter, FaTelegram } from "react-icons/fa6";
 import { motion, AnimatePresence } from "framer-motion";
 import { useCopyToClipboard } from "../../hooks/useCopyToClipboard";
 
 const EMAIL = "shushaykebedew12@gmail.com";
 
 const socialLinks = [
+  {
+    icon: FaTelegram,
+    link: "https://t.me/shushay_kebedew",
+    label: "Telegram",
+  },
   {
     icon: Facebook,
     link: "https://www.facebook.com/shushay.kebedew",
