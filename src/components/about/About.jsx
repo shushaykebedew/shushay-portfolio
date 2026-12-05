@@ -4,7 +4,6 @@ import { CircleCheck, Sparkles, Code, Briefcase, Award } from "lucide-react";
 import SectionHeader from "../ui/SectionHeader";
 import { gsap } from "../../lib/gsap";
 import { certifications } from "../certifications/constants";
-import { projects } from "../projects/constants";
 
 const totalCertifications = certifications.reduce(
   (acc, provider) => acc + provider.courses.length,
@@ -13,7 +12,7 @@ const totalCertifications = certifications.reduce(
 
 const STATS = [
   { label: "Years Experience", value: 2, suffix: "+", icon: Briefcase },
-  { label: "Featured Projects", value: projects.length, suffix: "", icon: Code },
+  { label: "Projects Delivered", value: 20, suffix: "+", icon: Code },
   { label: "Courses & Credentials", value: totalCertifications, suffix: "+", icon: Award },
 ];
 
