@@ -13,7 +13,7 @@ const totalCertifications = certifications.reduce(
 
 const STATS = [
   { label: "Years Experience", value: 2, suffix: "+", icon: Briefcase },
-  { label: "Projects Delivered", value: 20, suffix: "+", icon: Code },
+  { label: "Featured Projects", value: projects.length, suffix: "", icon: Code },
   { label: "Courses & Credentials", value: totalCertifications, suffix: "+", icon: Award },
 ];
 
@@ -128,7 +128,7 @@ export default function About() {
               <div className="absolute -bottom-2 -right-2 glass-card px-3.5 sm:px-4 py-2 rounded-2xl flex items-center gap-2 shadow-2xl border border-cyan-500/40 bg-white/95 dark:bg-slate-900/95 text-slate-900 dark:text-white">
                 <Sparkles className="w-4 h-4 text-cyan-600 dark:text-cyan-400 animate-spin-slow flex-shrink-0" />
                 <span className="text-[11px] sm:text-xs font-black text-cyan-700 dark:text-cyan-300 whitespace-nowrap">
-                  Full-Stack Developer
+                  Software Engineer
                 </span>
               </div>
             </div>
@@ -156,9 +156,6 @@ export default function About() {
                 );
               })}
             </div>
-            <p className="mt-3 max-w-sm text-center text-[10px] sm:text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-              20+ projects delivered across client work and independent products. This portfolio highlights selected representative projects.
-            </p>
           </div>
 
           {/* Right Column Content */}
@@ -169,12 +166,11 @@ export default function About() {
                 <strong className="text-slate-900 dark:text-white font-black text-cyan-700 dark:text-cyan-400">
                   Shushay Kebedew
                 </strong>
-                , a Full-Stack Developer focused on building reliable, user-centered
-                web applications. With more than two years of experience, I've contributed to products for
-                international clients and local teams, progressing from frontend
-                development at Metnee Systems to full-stack work at Blih Marketing
-                & Communications. My work spans responsive interfaces, REST APIs,
-                and database-backed application features.
+                , a Software Engineer with 2+ years of experience building and improving
+                web applications for local teams and international clients. I started
+                in frontend development at Metnee Systems and progressed into full-stack
+                work at Blih Marketing & Communications. My work spans responsive
+                interfaces, REST APIs, and database-backed application features.
               </p>
 
               <p className="leading-relaxed text-xs sm:text-sm md:text-base 2xl:text-lg text-slate-600 dark:text-slate-400 font-medium">

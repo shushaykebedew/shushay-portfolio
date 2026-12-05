@@ -22,7 +22,7 @@ export default function Projects() {
               Featured <span className="brand-gradient-text">Works</span>
             </>
           }
-          description="20+ projects delivered across client work and independent products. This portfolio highlights selected representative projects; private and confidential work is not publicly displayed."
+          description="Selected web applications and data-driven products, highlighting my contributions across frontend engineering, backend development, and applied machine learning."
         />
 
         {/* Category Filter Tabs */}
