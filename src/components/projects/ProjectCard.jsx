@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { Github, ExternalLink, ArrowUpRight, Play, Lock } from "lucide-react";
 import LazyImage from "./LazyImage";
 
@@ -17,6 +17,7 @@ export default function ProjectCard({
   const videoRef = useRef(null);
   const [videoReady, setVideoReady] = useState(false);
   const [hovered, setHovered] = useState(false);
+  const shouldReduceMotion = useReducedMotion();
 
   const handleMouseEnter = () => {
     setHovered(true);
@@ -39,8 +40,19 @@ export default function ProjectCard({
       className={`group relative glass-card rounded-3xl overflow-hidden flex flex-col h-full glow-hover border border-slate-200 dark:border-cyan-500/20 hover:border-cyan-500/50 transition-all duration-300 ${
         isFeatured ? "md:col-span-2 lg:grid lg:grid-cols-12 lg:gap-6 items-stretch" : ""
       }`}
-      whileHover={{ y: -6 }}
-      transition={{ duration: 0.3, ease: "easeOut" }}
+      initial={
+        shouldReduceMotion
+          ? false
+          : { opacity: 0, filter: "blur(8px)", y: 20 }
+      }
+      whileInView={{ opacity: 1, filter: "blur(0px)", y: 0 }}
+      viewport={{ once: true, amount: 0.15 }}
+      whileHover={shouldReduceMotion ? {} : { y: -6, transition: { duration: 0.3, ease: "easeOut" } }}
+      transition={{
+        duration: shouldReduceMotion ? 0 : 0.65,
+        delay: shouldReduceMotion ? 0 : (index % 2) * 0.1,
+        ease: "easeOut",
+      }}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
     >

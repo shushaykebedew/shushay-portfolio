@@ -58,9 +58,9 @@ export default function App() {
         <main id="main-content" className="flex-1 w-full pt-16 sm:pt-18 2xl:pt-22">
           <Hero />
           <About />
-          <Skills />
           <Experience />
           <Projects />
+          <Skills />
           <Education />
           <Certifications />
           <Contact />

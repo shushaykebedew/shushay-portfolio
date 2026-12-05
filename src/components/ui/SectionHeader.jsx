@@ -26,16 +26,16 @@ export default function SectionHeader({ subtitle, title, description, align = "c
       if (subtitleRef.current) {
         tl.fromTo(
           subtitleRef.current,
-          { opacity: 0, y: 15, scale: 0.95 },
-          { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)" }
+          { opacity: 0, filter: "blur(8px)", y: 20 },
+          { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.65, ease: "power2.out" }
         );
       }
 
       if (titleRef.current) {
         tl.fromTo(
           titleRef.current,
-          { opacity: 0, y: 25 },
-          { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" },
+          { opacity: 0, filter: "blur(8px)", y: 20 },
+          { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.65, ease: "power2.out" },
           "-=0.2"
         );
       }
@@ -52,8 +52,8 @@ export default function SectionHeader({ subtitle, title, description, align = "c
       if (descRef.current) {
         tl.fromTo(
           descRef.current,
-          { opacity: 0, y: 15 },
-          { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" },
+          { opacity: 0, filter: "blur(8px)", y: 20 },
+          { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.65, ease: "power2.out" },
           "-=0.2"
         );
       }

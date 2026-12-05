@@ -19,9 +19,9 @@ import {
 const links = [
   { label: "Home", id: "home", icon: Home },
   { label: "About", id: "about", icon: User },
-  { label: "Skills", id: "skills", icon: Wrench },
   { label: "Experience", id: "experience", icon: Briefcase },
   { label: "Projects", id: "projects", icon: FolderKanban },
+  { label: "Skills", id: "skills", icon: Wrench },
   { label: "Education", id: "education", icon: GraduationCap },
   { label: "Certifications", id: "certifications", icon: Award },
   { label: "Contact", id: "contact", icon: Mail },

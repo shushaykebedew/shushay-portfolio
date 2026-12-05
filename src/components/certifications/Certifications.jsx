@@ -17,15 +17,14 @@ export default function Certifications() {
         if (!card) return;
         gsap.fromTo(
           card,
-          { opacity: 0, filter: "blur(10px)", y: 35, scale: 0.96 },
+          { opacity: 0, filter: "blur(8px)", y: 20 },
           {
             opacity: 1,
             filter: "blur(0px)",
             y: 0,
-            scale: 1,
-            duration: 0.7,
-            delay: (idx % 3) * 0.12,
-            ease: "power3.out",
+            duration: 0.65,
+            delay: (idx % 3) * 0.1,
+            ease: "power2.out",
             scrollTrigger: {
               trigger: card,
               start: "top 85%",
