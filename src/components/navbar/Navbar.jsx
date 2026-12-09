@@ -216,11 +216,17 @@ export default function Navbar({ theme, setTheme }) {
               aria-label="Toggle Dark Mode"
               className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 text-cyan-600 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-slate-50 hover:shadow-md cursor-pointer dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-cyan-400 dark:hover:bg-slate-800 dark:hover:text-white"
             >
-              {theme === "dark" ? (
-                <Sun className="w-4 h-4 sm:w-[18px] sm:h-[18px] 2xl:w-5 2xl:h-5" />
-              ) : (
-                <Moon className="w-4 h-4 sm:w-[18px] sm:h-[18px] 2xl:w-5 2xl:h-5" />
-              )}
+              <AnimatePresence mode="wait" initial={false}>
+                {theme === "dark" ? (
+                  <motion.span key="sun" initial={{ rotate: -90, opacity: 0, scale: 0.65 }} animate={{ rotate: 0, opacity: 1, scale: 1 }} exit={{ rotate: 90, opacity: 0, scale: 0.65 }} transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }} className="flex items-center justify-center">
+                    <Sun className="w-4 h-4 sm:w-[18px] sm:h-[18px] 2xl:w-5 2xl:h-5" />
+                  </motion.span>
+                ) : (
+                  <motion.span key="moon" initial={{ rotate: 90, opacity: 0, scale: 0.65 }} animate={{ rotate: 0, opacity: 1, scale: 1 }} exit={{ rotate: -90, opacity: 0, scale: 0.65 }} transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }} className="flex items-center justify-center">
+                    <Moon className="w-4 h-4 sm:w-[18px] sm:h-[18px] 2xl:w-5 2xl:h-5" />
+                  </motion.span>
+                )}
+              </AnimatePresence>
             </button>
           </div>
         </nav>
@@ -232,11 +238,17 @@ export default function Navbar({ theme, setTheme }) {
             aria-label="Toggle Dark Mode"
             className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 text-cyan-600 shadow-sm transition-colors cursor-pointer dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-cyan-400"
           >
-            {theme === "dark" ? (
-              <Sun className="w-4.5 h-4.5" />
-            ) : (
-              <Moon className="w-4.5 h-4.5" />
-            )}
+            <AnimatePresence mode="wait" initial={false}>
+                {theme === "dark" ? (
+                  <motion.span key="sun" initial={{ rotate: -90, opacity: 0, scale: 0.65 }} animate={{ rotate: 0, opacity: 1, scale: 1 }} exit={{ rotate: 90, opacity: 0, scale: 0.65 }} transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }} className="flex items-center justify-center">
+                    <Sun className="w-4.5 h-4.5" />
+                  </motion.span>
+                ) : (
+                  <motion.span key="moon" initial={{ rotate: 90, opacity: 0, scale: 0.65 }} animate={{ rotate: 0, opacity: 1, scale: 1 }} exit={{ rotate: -90, opacity: 0, scale: 0.65 }} transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }} className="flex items-center justify-center">
+                    <Moon className="w-4.5 h-4.5" />
+                  </motion.span>
+                )}
+              </AnimatePresence>
           </button>
 
           <button

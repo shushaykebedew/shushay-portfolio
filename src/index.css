@@ -491,3 +491,50 @@ select:focus-visible {
   outline: none !important;
   outline-offset: 0 !important;
 }
+
+
+/* ---------- Refined light/dark theme transition ---------- */
+html {
+  transition: background-color 450ms cubic-bezier(0.22, 1, 0.36, 1), color 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body {
+  transition: background-color 450ms cubic-bezier(0.22, 1, 0.36, 1), color 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Extend the theme transition without changing hover/transform behavior. */
+.transition-colors,
+.theme-transition,
+.glass-card,
+.glass-card-strong {
+  transition-duration: 450ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* A restrained blue/teal aura fades in over the page when dark mode is active. */
+html::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(ellipse 78% 58% at 50% 0%, rgba(37, 99, 235, 0.10) 0%, rgba(15, 118, 110, 0.07) 38%, transparent 74%);
+  transition: opacity 480ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.dark::before {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body,
+  .transition-colors,
+  .theme-transition,
+  .glass-card,
+  .glass-card-strong,
+  html::before {
+    transition-duration: 0.01ms !important;
+  }
+}
