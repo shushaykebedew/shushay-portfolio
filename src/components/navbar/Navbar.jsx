@@ -92,6 +92,54 @@ export default function Navbar({ theme, setTheme }) {
   const [activeSection, setActiveSection] = useState("home");
   const [scrolled, setScrolled] = useState(false);
 
+  const toggleTheme = (button) => {
+    const root = document.documentElement;
+    const current = root.dataset.mode || (root.classList.contains("dark") ? "dark" : theme);
+    const next = current === "dark" ? "light" : "dark";
+
+    const apply = () => {
+      root.dataset.mode = next;
+      root.dataset.theme = next;
+      root.classList.toggle("dark", next === "dark");
+      setTheme(next);
+    };
+
+    if (
+      !document.startViewTransition ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      apply();
+      return;
+    }
+
+    const rect = button.getBoundingClientRect();
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+    const radius = Math.hypot(
+      Math.max(x, window.innerWidth - x),
+      Math.max(y, window.innerHeight - y)
+    );
+
+    const transition = document.startViewTransition(apply);
+    transition.ready.then(() => {
+      root.animate(
+        {
+          clipPath: [
+            `circle(0px at ${x}px ${y}px)`,
+            `circle(${radius}px at ${x}px ${y}px)`,
+          ],
+        },
+        {
+          duration: 650,
+          easing: "ease-in-out",
+          pseudoElement: "::view-transition-new(root)",
+        }
+      );
+    }).catch(() => {
+      // The theme is already applied; unsupported transition states need no fallback.
+    });
+  };
+
   useEffect(() => {
     if (menuOpen) {
       const scrollY = window.scrollY;
@@ -212,21 +260,12 @@ export default function Navbar({ theme, setTheme }) {
           {/* Dark Mode Toggle */}
           <div className="ml-2 border-l border-slate-200 pl-2.5 dark:border-slate-800">
             <button
-              onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+              onClick={(event) => toggleTheme(event.currentTarget)}
               aria-label="Toggle Dark Mode"
-              className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 text-cyan-600 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-slate-50 hover:shadow-md cursor-pointer dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-cyan-400 dark:hover:bg-slate-800 dark:hover:text-white"
+              className="theme-toggle rounded-xl border border-slate-200/80 bg-white/80 p-2.5 text-cyan-600 shadow-sm hover:bg-slate-50 hover:shadow-md cursor-pointer dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-cyan-400 dark:hover:bg-slate-800 dark:hover:text-white"
             >
-              <AnimatePresence mode="wait" initial={false}>
-                {theme === "dark" ? (
-                  <motion.span key="sun" initial={{ rotate: -90, opacity: 0, scale: 0.65 }} animate={{ rotate: 0, opacity: 1, scale: 1 }} exit={{ rotate: 90, opacity: 0, scale: 0.65 }} transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }} className="flex items-center justify-center">
-                    <Sun className="w-4 h-4 sm:w-[18px] sm:h-[18px] 2xl:w-5 2xl:h-5" />
-                  </motion.span>
-                ) : (
-                  <motion.span key="moon" initial={{ rotate: 90, opacity: 0, scale: 0.65 }} animate={{ rotate: 0, opacity: 1, scale: 1 }} exit={{ rotate: -90, opacity: 0, scale: 0.65 }} transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }} className="flex items-center justify-center">
-                    <Moon className="w-4 h-4 sm:w-[18px] sm:h-[18px] 2xl:w-5 2xl:h-5" />
-                  </motion.span>
-                )}
-              </AnimatePresence>
+              <Sun className="theme-icon sun w-4 h-4 sm:w-[18px] sm:h-[18px] 2xl:w-5 2xl:h-5" aria-hidden="true" />
+              <Moon className="theme-icon moon w-4 h-4 sm:w-[18px] sm:h-[18px] 2xl:w-5 2xl:h-5" aria-hidden="true" />
             </button>
           </div>
         </nav>
@@ -234,21 +273,12 @@ export default function Navbar({ theme, setTheme }) {
         {/* Mobile Actions */}
         <div className="lg:hidden flex items-center gap-2">
           <button
-            onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+            onClick={(event) => toggleTheme(event.currentTarget)}
             aria-label="Toggle Dark Mode"
-            className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 text-cyan-600 shadow-sm transition-colors cursor-pointer dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-cyan-400"
+            className="theme-toggle rounded-xl border border-slate-200/80 bg-white/80 p-2.5 text-cyan-600 shadow-sm cursor-pointer dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-cyan-400"
           >
-            <AnimatePresence mode="wait" initial={false}>
-                {theme === "dark" ? (
-                  <motion.span key="sun" initial={{ rotate: -90, opacity: 0, scale: 0.65 }} animate={{ rotate: 0, opacity: 1, scale: 1 }} exit={{ rotate: 90, opacity: 0, scale: 0.65 }} transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }} className="flex items-center justify-center">
-                    <Sun className="w-4.5 h-4.5" />
-                  </motion.span>
-                ) : (
-                  <motion.span key="moon" initial={{ rotate: 90, opacity: 0, scale: 0.65 }} animate={{ rotate: 0, opacity: 1, scale: 1 }} exit={{ rotate: -90, opacity: 0, scale: 0.65 }} transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }} className="flex items-center justify-center">
-                    <Moon className="w-4.5 h-4.5" />
-                  </motion.span>
-                )}
-              </AnimatePresence>
+            <Sun className="theme-icon sun w-4.5 h-4.5" aria-hidden="true" />
+            <Moon className="theme-icon moon w-4.5 h-4.5" aria-hidden="true" />
           </button>
 
           <button

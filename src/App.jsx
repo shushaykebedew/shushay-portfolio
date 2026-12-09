@@ -23,11 +23,10 @@ export default function App() {
 
   // Apply dark class to <html> immediately
   useEffect(() => {
-    if (theme === "dark") {
-      document.documentElement.classList.add("dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-    }
+    const root = document.documentElement;
+    root.dataset.mode = theme;
+    root.dataset.theme = theme;
+    root.classList.toggle("dark", theme === "dark");
   }, [theme]);
 
   // Persist theme in localStorage
